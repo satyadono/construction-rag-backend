@@ -3,6 +3,7 @@ Centralized mock data store for Construction RAG Backend
 Based on the specification in generate.md
 """
 
+
 # Single project data following the specification
 PROJECT = {
     "project_id": "202500368031",
